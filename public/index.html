@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Store - Cross-Device Sync</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-container">
+    <header class="glass-header">
+      <div class="logo">
+        <div class="logo-icon"></div>
+        <h1>Lumina</h1>
+      </div>
+      <div class="user-controls">
+        <span id="user-status" class="status-badge offline">Anonymous</span>
+        <button id="login-btn" class="btn primary-btn">Login</button>
+        <button id="logout-btn" class="btn secondary-btn hidden">Logout</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="products-section">
+        <h2>Explore Products</h2>
+        <div class="product-grid" id="product-grid">
+          <!-- Products injected via JS -->
+        </div>
+      </section>
+
+      <section class="recently-viewed-section">
+        <h2>Recently Viewed</h2>
+        <div class="recently-viewed-container">
+          <div class="product-grid" id="recently-viewed-grid">
+            <!-- History injected via JS -->
+          </div>
+          <div id="empty-history" class="empty-state">
+            <p>You haven't viewed any products yet.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
